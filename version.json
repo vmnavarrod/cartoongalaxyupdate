@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "notas": "Versión inicial de Cartoon Galaxy.",
-  "apkUrl": ""
+  "versionCode": 3,
+  "versionName": "2.1",
+  "notas": "Actualización a Cartoon Galaxy v2.1 (prueba del sistema de auto-actualización).",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.1/CartoonGalaxy-v2.1.apk"
 }
