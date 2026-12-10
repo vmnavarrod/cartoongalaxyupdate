@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2.2",
-  "notas": "Nuevo canal de Kick (Cartoon Galaxy) con verificación automática de transmisión en vivo.",
-  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.2/CartoonGalaxy-v2.2.apk"
+  "versionCode": 5,
+  "versionName": "2.3",
+  "notas": "Corrección: los canales ahora cargan correctamente al salir y volver a entrar a la app.",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.3/CartoonGalaxy-v2.3.apk"
 }
