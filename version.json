@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
-  "notas": "Corrección: los canales ahora cargan correctamente al salir y volver a entrar a la app.",
-  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.3/CartoonGalaxy-v2.3.apk"
+  "versionCode": 6,
+  "versionName": "2.4",
+  "notas": "Nuevo canal de Twitch (Cartoon Galaxy) con logo circular y verificación automática en vivo.",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.4/CartoonGalaxy-v2.4.apk"
 }
