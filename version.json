@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "2.1",
-  "notas": "Actualización a Cartoon Galaxy v2.1 (prueba del sistema de auto-actualización).",
-  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.1/CartoonGalaxy-v2.1.apk"
+  "versionCode": 4,
+  "versionName": "2.2",
+  "notas": "Nuevo canal de Kick (Cartoon Galaxy) con verificación automática de transmisión en vivo.",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.2/CartoonGalaxy-v2.2.apk"
 }
