@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5",
-  "notas": "Reloj permanente en pantalla (formato HH:mm) visible tanto en el menú principal como en pantalla completa.",
-  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.5/CartoonGalaxy-v2.5.apk"
+  "versionCode": 8,
+  "versionName": "2.6",
+  "notas": "Vista previa más grande en pantalla principal, recuadros de canales más compactos y cambio de señales con botones Arriba/Abajo.",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.6/CartoonGalaxy-v2.6.apk"
 }
