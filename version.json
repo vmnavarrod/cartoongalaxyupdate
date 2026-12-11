@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4",
-  "notas": "Nuevo canal de Twitch (Cartoon Galaxy) con logo circular y verificación automática en vivo.",
-  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.4/CartoonGalaxy-v2.4.apk"
+  "versionCode": 7,
+  "versionName": "2.5",
+  "notas": "Reloj permanente en pantalla (formato HH:mm) visible tanto en el menú principal como en pantalla completa.",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.5/CartoonGalaxy-v2.5.apk"
 }
