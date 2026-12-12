@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
-  "notas": "Vista previa más grande en pantalla principal, recuadros de canales más compactos y cambio de señales con botones Arriba/Abajo.",
-  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.6/CartoonGalaxy-v2.6.apk"
+  "versionCode": 11,
+  "versionName": "2.9",
+  "notas": "Corrección en etiqueta SOLO SUSCRIPCIÓN completa en las tarjetas y detección en vivo real para Twitch y Kick.",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.9/CartoonGalaxy-v2.9.apk"
 }
