@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.9",
-  "notas": "Corrección en etiqueta SOLO SUSCRIPCIÓN completa en las tarjetas y detección en vivo real para Twitch y Kick.",
-  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v2.9/CartoonGalaxy-v2.9.apk"
+  "versionCode": 20,
+  "versionName": "3.8",
+  "notas": "Señales de suscripción en teléfono requieren 2 toques o agrandar pantalla para abrir OK.ru.",
+  "apkUrl": "https://github.com/vmnavarrod/cartoongalaxyupdate/releases/download/v3.8/CartoonGalaxy-v3.8.apk"
 }
